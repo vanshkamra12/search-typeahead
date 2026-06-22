@@ -1,0 +1,14 @@
+data/queries.db
+backend/data/queries.db
+*.db
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+*.egg-info/
+.env
+venv/
+env/
+.idea/
+.vscode/
